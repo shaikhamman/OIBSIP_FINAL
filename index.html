@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OIBSIP — Web Development & Designing Projects</title>
+  <meta name="description" content="Oasis Infobyte internship — all Web Development & Designing tasks (Levels 1, 2 and 3)." />
+  <style>
+    :root { --bg:#0b1020; --card:#151b33; --text:#e7e9f5; --muted:#9aa3c7; --accent:#7c5cff; --accent2:#22d3ee; --l1:#22c55e; --l2:#f59e0b; --l3:#ef4444; }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:"Segoe UI",Roboto,Arial,sans-serif;background:radial-gradient(circle at 15% 10%,rgba(124,92,255,.25),transparent 40%),radial-gradient(circle at 85% 90%,rgba(34,211,238,.18),transparent 40%),var(--bg);color:var(--text);min-height:100vh;line-height:1.6}
+    .wrap{max-width:1120px;margin:0 auto;padding:56px 20px}
+    header{text-align:center;margin-bottom:48px}
+    .badge{display:inline-block;padding:6px 14px;border-radius:999px;background:rgba(124,92,255,.15);color:#b9a8ff;font-size:.85rem;font-weight:600;letter-spacing:.04em}
+    h1{font-size:clamp(2rem,5vw,3rem);margin:14px 0 8px;background:linear-gradient(90deg,#fff,#b9a8ff,var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+    header p{color:var(--muted);max-width:620px;margin:0 auto}
+    /* ✏️ Replace "Your Name" below with your name */
+    .who{margin-top:14px;font-weight:600}
+    h2{display:flex;align-items:center;gap:10px;font-size:1.3rem;margin:40px 0 16px}
+    h2 span{font-size:.75rem;padding:3px 10px;border-radius:999px;color:#000;font-weight:700}
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+    .card{background:var(--card);border:1px solid rgba(255,255,255,.07);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:10px;transition:transform .2s,border-color .2s}
+    .card:hover{transform:translateY(-4px);border-color:rgba(124,92,255,.5)}
+    .icon{font-size:2rem}
+    .card h3{font-size:1.1rem}
+    .card p{color:var(--muted);font-size:.9rem;flex:1}
+    .tags{display:flex;flex-wrap:wrap;gap:6px}
+    .tags i{font-style:normal;font-size:.72rem;padding:3px 9px;border-radius:999px;background:rgba(255,255,255,.07);color:#cdd3f0}
+    .links{display:flex;gap:10px;margin-top:6px}
+    .btn{flex:1;text-align:center;padding:9px 12px;border-radius:10px;font-weight:600;font-size:.88rem;text-decoration:none;transition:opacity .2s}
+    .btn:hover{opacity:.85}
+    .primary{background:var(--accent);color:#fff}
+    .ghost{border:1px solid rgba(255,255,255,.15);color:var(--text)}
+    .wide{grid-column:1/-1}
+    .note{font-size:.8rem;color:var(--muted)}
+    footer{text-align:center;color:var(--muted);font-size:.85rem;margin-top:56px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="badge">OASIS INFOBYTE · SIP</span>
+      <h1>Web Development &amp; Designing</h1>
+      <p>All 8 tasks across Levels 1, 2 and 3: static sites, interactive JavaScript apps, and a full-stack MERN application.</p>
+      <p class="who">by Your Name</p>
+    </header>
+
+    <h2>Level 1 <span style="background:var(--l1)">3 tasks</span></h2>
+    <div class="grid">
+      <article class="card"><div class="icon">☕</div><h3>Landing Page</h3><p>Responsive landing page for "Brewly", a coffee-subscription brand. Pure HTML &amp; CSS, with a CSS-only mobile menu.</p><div class="tags"><i>HTML5</i><i>CSS3</i><i>Flexbox/Grid</i></div><div class="links"><a class="btn primary" href="WebDev-L1-LandingPage/">Live demo</a><a class="btn ghost" href="WebDev-L1-LandingPage/README.md">Details</a></div></article>
+      <article class="card"><div class="icon">👤</div><h3>Personal Portfolio</h3><p>Portfolio with skills, projects, contact form and smooth-scroll navigation.</p><div class="tags"><i>HTML5</i><i>CSS3</i><i>JavaScript</i></div><div class="links"><a class="btn primary" href="WebDev-L1-Portfolio/">Live demo</a><a class="btn ghost" href="WebDev-L1-Portfolio/README.md">Details</a></div></article>
+      <article class="card"><div class="icon">🌡️</div><h3>Temperature Converter</h3><p>Converts between °C, °F and K, with input validation and absolute-zero handling.</p><div class="tags"><i>HTML5</i><i>CSS3</i><i>Vanilla JS</i></div><div class="links"><a class="btn primary" href="WebDev-L1-TemperatureConverter/">Live demo</a><a class="btn ghost" href="WebDev-L1-TemperatureConverter/README.md">Details</a></div></article>
+    </div>
+
+    <h2>Level 2 <span style="background:var(--l2)">4 tasks</span></h2>
+    <div class="grid">
+      <article class="card"><div class="icon">🧮</div><h3>Calculator</h3><p>Calculator that respects operator precedence and handles division by zero, without using eval(). Supports keyboard input.</p><div class="tags"><i>CSS Grid</i><i>Vanilla JS</i></div><div class="links"><a class="btn primary" href="WebDev-L2-Calculator/">Live demo</a><a class="btn ghost" href="WebDev-L2-Calculator/README.md">Details</a></div></article>
+      <article class="card"><div class="icon">🚀</div><h3>Tribute Page</h3><p>Tribute to Dr. Vikram Sarabhai, father of India's space programme, with a timeline and legacy section.</p><div class="tags"><i>HTML5</i><i>CSS3</i></div><div class="links"><a class="btn primary" href="WebDev-L2-TributePage/">Live demo</a><a class="btn ghost" href="WebDev-L2-TributePage/README.md">Details</a></div></article>
+      <article class="card"><div class="icon">✅</div><h3>To-Do Web App</h3><p>Pending and completed lists, inline editing, timestamps and localStorage persistence.</p><div class="tags"><i>DOM</i><i>localStorage</i></div><div class="links"><a class="btn primary" href="WebDev-L2-TodoApp/">Live demo</a><a class="btn ghost" href="WebDev-L2-TodoApp/README.md">Details</a></div></article>
+      <article class="card"><div class="icon">🔐</div><h3>Login Authentication</h3><p>Register, log in, view a protected dashboard and log out. Passwords are stored as salted SHA-256 hashes.</p><div class="tags"><i>JavaScript</i><i>Web Crypto</i></div><div class="links"><a class="btn primary" href="WebDev-L2-LoginAuth/">Live demo</a><a class="btn ghost" href="WebDev-L2-LoginAuth/README.md">Details</a></div></article>
+    </div>
+
+    <h2>Level 3 <span style="background:var(--l3)">full-stack</span></h2>
+    <div class="grid">
+      <article class="card wide"><div class="icon">🍕</div><h3>Pizza Delivery Full-Stack Application</h3>
+        <p>MERN app with email verification, JWT auth, a 4-step custom pizza builder, Razorpay test payments, real-time order tracking (Socket.IO), an admin inventory dashboard, and automated low-stock email alerts (node-cron).</p>
+        <div class="tags"><i>React</i><i>Node.js</i><i>Express</i><i>MongoDB</i><i>Razorpay</i><i>Socket.IO</i><i>node-cron</i></div>
+        <!-- ✏️ After deploying on Render, replace the href below with your Render URL -->
+        <div class="links" style="max-width:420px"><a class="btn primary" href="https://pizza-palace.onrender.com" target="_blank" rel="noopener">Live demo (Render)</a><a class="btn ghost" href="WebDev-L3-PizzaDelivery/README.md">Details</a></div>
+        <p class="note">Hosted on Render's free tier, so the first load can take about 50 seconds while the server wakes up.</p>
+      </article>
+    </div>
+
+    <footer>Built for the Oasis Infobyte Summer Internship Program · #oasisinfobyte · <a id="repoLink" class="note" href="#" style="color:#b9a8ff">View source on GitHub</a></footer>
+  </div>
+  <script>
+    // On GitHub Pages (username.github.io/OIBSIP/), point "Details" buttons to the matching folder on GitHub.
+    (function () {
+      var host = location.hostname, m = host.match(/^([^.]+)\.github\.io$/);
+      var repoLink = document.getElementById("repoLink");
+      if (!m) { repoLink.style.display = "none"; return; }
+      var repo = location.pathname.split("/").filter(Boolean)[0] || "OIBSIP";
+      var base = "https://github.com/" + m[1] + "/" + repo;
+      repoLink.href = base;
+      document.querySelectorAll('a[href$="README.md"]').forEach(function (a) {
+        a.href = base + "/tree/main/" + a.getAttribute("href").replace("/README.md", "");
+        a.target = "_blank"; a.rel = "noopener";
+      });
+    })();
+  </script>
+</body>
+</html>

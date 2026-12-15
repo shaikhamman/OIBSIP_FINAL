@@ -1,0 +1,32 @@
+# Render Blueprint — deploys the Level 3 Pizza Delivery app (React + Express in one web service).
+# Render dashboard → New → Blueprint → pick this GitHub repo. You'll be asked for MONGO_URI.
+services:
+  - type: web
+    name: pizza-palace
+    runtime: node
+    plan: free
+    rootDir: WebDev-L3-PizzaDelivery
+    buildCommand: npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: "20"
+      - key: MONGOMS_DISABLE_POSTINSTALL      # skip downloading the in-memory MongoDB binary
+        value: "1"
+      - key: MONGO_URI                        # paste your MongoDB Atlas connection string
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: ADMIN_EMAIL
+        value: admin@pizzapalace.com
+      - key: ADMIN_PASSWORD                   # change this after deploying!
+        value: Admin@123
+      - key: SHOW_DEV_LINKS                   # show verify/reset links on screen (demo without SMTP)
+        value: "true"
+      - key: RAZORPAY_KEY_ID                  # optional: Razorpay TEST key id
+        sync: false
+      - key: RAZORPAY_KEY_SECRET              # optional: Razorpay TEST key secret
+        sync: false
