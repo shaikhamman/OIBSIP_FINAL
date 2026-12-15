@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Brewly — freshly roasted specialty coffee, delivered to your door every month." />
+  <title>Brewly | Specialty Coffee, Delivered Fresh</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== STICKY NAVBAR (pure CSS mobile toggle) ========== -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">
+        <span class="logo-mark">☕</span> Brewly
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation" />
+      <label for="nav-toggle" class="nav-burger" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </label>
+
+      <nav class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#how">How It Works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#contact" class="btn btn-small">Get Started</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========== HERO ========== -->
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <span class="eyebrow">Small-batch · Ethically sourced</span>
+          <h1>Great coffee,<br />roasted the week you drink it.</h1>
+          <p class="subheadline">
+            Brewly partners with independent farms across Chikmagalur, Coorg and beyond
+            to deliver freshly roasted beans to your door — on your schedule.
+          </p>
+          <div class="hero-actions">
+            <a href="#pricing" class="btn btn-primary">Start My Subscription</a>
+            <a href="#how" class="btn btn-ghost">See how it works →</a>
+          </div>
+          <ul class="hero-stats">
+            <li><strong>12k+</strong><span>Happy subscribers</span></li>
+            <li><strong>48 hrs</strong><span>Roast-to-door</span></li>
+            <li><strong>4.9★</strong><span>Average rating</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="cup">
+            <div class="steam s1"></div>
+            <div class="steam s2"></div>
+            <div class="steam s3"></div>
+            <div class="cup-body"><div class="coffee"></div></div>
+            <div class="cup-handle"></div>
+            <div class="saucer"></div>
+          </div>
+          <div class="badge badge-1">🌱 100% Arabica</div>
+          <div class="badge badge-2">🚚 Free delivery</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FEATURES ========== -->
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Why Brewly</span>
+          <h2>Everything you love about café coffee — at home</h2>
+          <p>We obsess over every step so your morning cup is never ordinary.</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="card">
+            <div class="card-icon">🔥</div>
+            <h3>Roasted to Order</h3>
+            <p>Your beans are roasted only after you order, then shipped within 48 hours for peak flavour.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">🌍</div>
+            <h3>Direct From Farms</h3>
+            <p>We pay growers above fair-trade prices and share every farm's story on your bag.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">⚙️</div>
+            <h3>Ground Your Way</h3>
+            <p>Whole bean, espresso, French press or filter — choose the grind that suits your brewer.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">📅</div>
+            <h3>Flexible Plans</h3>
+            <p>Pause, skip or cancel anytime. No contracts, no hidden fees, no awkward phone calls.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== HOW IT WORKS ========== -->
+    <section id="how" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">How it works</span>
+          <h2>Three steps to a better brew</h2>
+        </div>
+        <ol class="steps">
+          <li class="step">
+            <span class="step-num">01</span>
+            <h3>Take the taste quiz</h3>
+            <p>Tell us how you brew and what flavours you enjoy — fruity, chocolatey or bold.</p>
+          </li>
+          <li class="step">
+            <span class="step-num">02</span>
+            <h3>We roast &amp; ship</h3>
+            <p>Our roasters prepare your personalised selection and dispatch it fresh.</p>
+          </li>
+          <li class="step">
+            <span class="step-num">03</span>
+            <h3>Sip, rate, repeat</h3>
+            <p>Rate each bag and we'll fine-tune your next delivery to your taste.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ========== PRICING ========== -->
+    <section id="pricing" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Pricing</span>
+          <h2>Simple plans for every coffee lover</h2>
+        </div>
+        <div class="pricing-grid">
+          <article class="price-card">
+            <h3>Starter</h3>
+            <p class="price">₹499<span>/month</span></p>
+            <ul>
+              <li>250 g of coffee</li>
+              <li>1 single-origin bag</li>
+              <li>Free delivery</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline">Choose Starter</a>
+          </article>
+          <article class="price-card featured">
+            <span class="ribbon">Most popular</span>
+            <h3>Enthusiast</h3>
+            <p class="price">₹899<span>/month</span></p>
+            <ul>
+              <li>500 g of coffee</li>
+              <li>2 rotating origins</li>
+              <li>Brew guide included</li>
+              <li>Free delivery</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary">Choose Enthusiast</a>
+          </article>
+          <article class="price-card">
+            <h3>Office</h3>
+            <p class="price">₹2,499<span>/month</span></p>
+            <ul>
+              <li>2 kg of coffee</li>
+              <li>4 origins + blends</li>
+              <li>Priority support</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline">Choose Office</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== TESTIMONIALS ========== -->
+    <section id="testimonials" class="section section-dark">
+      <div class="container">
+        <div class="section-head light">
+          <span class="eyebrow">Reviews</span>
+          <h2>Loved by home baristas</h2>
+        </div>
+        <div class="testimonial-grid">
+          <figure class="testimonial">
+            <blockquote>"I never knew coffee could taste like blueberries. Brewly completely changed my mornings."</blockquote>
+            <figcaption><span class="avatar">P</span> Priya S. <small>Ahmedabad</small></figcaption>
+          </figure>
+          <figure class="testimonial">
+            <blockquote>"Fresh, consistent and the pause button is a lifesaver when I travel. Highly recommended!"</blockquote>
+            <figcaption><span class="avatar">R</span> Rahul M. <small>Pune</small></figcaption>
+          </figure>
+          <figure class="testimonial">
+            <blockquote>"Our whole office switched to the Office plan. The team actually looks forward to coffee breaks."</blockquote>
+            <figcaption><span class="avatar">A</span> Ananya K. <small>Bengaluru</small></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CTA ========== -->
+    <section id="contact" class="cta">
+      <div class="container cta-inner">
+        <h2>Ready for your first fresh bag?</h2>
+        <p>Get 50% off your first month with code <strong>FRESHSTART</strong>.</p>
+        <a href="mailto:hello@brewly.example" class="btn btn-light">Claim My Offer</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#home" class="logo logo-light"><span class="logo-mark">☕</span> Brewly</a>
+        <p class="footer-text">Specialty coffee, roasted fresh and delivered with care.</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:hello@brewly.example">hello@brewly.example</a></li>
+          <li><a href="tel:+910000000000">+91 00000 00000</a></li>
+          <li>Ahmedabad, Gujarat, India</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow us</h4>
+        <ul class="socials">
+          <li><a href="#" aria-label="Instagram">Instagram</a></li>
+          <li><a href="#" aria-label="Twitter / X">Twitter / X</a></li>
+          <li><a href="#" aria-label="LinkedIn">LinkedIn</a></li>
+          <li><a href="#" aria-label="Facebook">Facebook</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© 2026 Brewly Coffee Co. All rights reserved. · Built for Oasis Infobyte Internship</p>
+  </footer>
+
+</body>
+</html>
